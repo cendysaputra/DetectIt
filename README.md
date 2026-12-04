@@ -2,6 +2,10 @@
 
 **See it, then box it.** Object detection with bounding boxes, class labels, and confidence.
 
+![DetectIt Streamlit demo](docs/demo.gif)
+
+*The Streamlit demo running the pretrained YOLO11n checkpoint on CPU. Moving the confidence slider changes the drawn boxes and the per-class count table. The sample image is `bus.jpg` from the Ultralytics package assets.*
+
 ## Overview
 
 DetectIt is a learning and portfolio project for object detection, one step up from image classification. Classification names the thing in the picture. Detection also says where it is: a box, a class, and a confidence for each object.
@@ -68,7 +72,7 @@ eval/                 scripts that write logs and metrics JSON
 app/                  Streamlit demo
 configs/              one YAML per experiment
 tests/
-docs/                 pipeline.svg and pipeline.png
+docs/                 pipeline.svg, pipeline.png, and demo.gif
 ```
 
 ## Getting started
